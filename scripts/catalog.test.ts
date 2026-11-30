@@ -805,6 +805,17 @@ test("restricted dataset page shows source access but no preview or download act
   assert.doesNotMatch(html, /Download &amp; API|Download csv|Copy URL|Preview/);
 });
 
+test("dataset showcase displays the dataset name below its title", () => {
+  const html = renderToStaticMarkup(
+    createElement(DatasetPage, {
+      dataset: tagged,
+      resources: [],
+      activity: [],
+    }),
+  );
+  assert.match(html, /<h1[^>]*>Interviews<\/h1><p[^>]*>oral-history<\/p><p[^>]*>Recorded conversations<\/p>/);
+});
+
 test("unmarked existing datasets retain their public resource display", () => {
   const dataset: Dataset = { ...tagged, file: "data.csv", format: "csv" };
   const resource = { name: "data", path: "data.csv", format: "csv" as const };
