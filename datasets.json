@@ -574,5 +574,44 @@
         "slug": "ds-layout-um"
       }
     ]
+  },
+  {
+    "namespace": "budaya-lab",
+    "slug": "ds-portal-test",
+    "draft": true,
+    "name": "Synthetic portal submission test",
+    "description": "Synthetic fixture for testing first-time public bucket-summary inclusion from a private dataset repository. Contains three invented records and no research data.",
+    "keywords": [
+      "task:portal-testing",
+      "project:steward-test",
+      "stage:master",
+      "synthetic",
+      "test-fixture"
+    ],
+    "access": "restricted",
+    "sources": [
+      {
+        "title": "GitHub repository (sign in for access)",
+        "path": "https://github.com/budaya-lab/ds-portal-test",
+        "access": "restricted"
+      }
+    ],
+    "resources": [
+      {
+        "name": "input",
+        "title": "Synthetic test records",
+        "path": "input.csv",
+        "format": "csv",
+        "access": "restricted",
+        "count": 3
+      },
+      {
+        "name": "buckets",
+        "title": "Public bucket summary",
+        "path": "buckets/budaya-lab/ds-portal-test.csv",
+        "format": "csv"
+      }
+    ],
+    "version": "0.1.0"
   }
 ]
