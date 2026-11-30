@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.6.0](https://github.com/budaya-lab/data-portal/compare/v1.5.0...v1.6.0) (2026-11-30)
+
+
+### Features
+
+* **catalogue:** show dataset slug below title ([4b446ea](https://github.com/budaya-lab/data-portal/commit/4b446ea6b837c6659c8aa77a1cb49c7d4b237bb2))
+* **catalogue:** show dataset slug below title ([e33a13a](https://github.com/budaya-lab/data-portal/commit/e33a13a0d037c7a90e57536524dc944573909148))
+
 ## [1.5.0](https://github.com/budaya-lab/data-portal/compare/v1.4.0...v1.5.0) (2026-11-24)
 
 
