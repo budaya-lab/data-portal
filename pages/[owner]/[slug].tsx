@@ -196,9 +196,12 @@ export default function DatasetPage({
           <div className="mb-4 font-sans text-xs font-semibold uppercase tracking-[0.14em] text-accent">
             Dataset
           </div>
-          <h1 className="mb-[18px] font-serif text-[42px] font-semibold leading-tight text-ink">
+          <h1 className="mb-1 font-serif text-[42px] font-semibold leading-tight text-ink">
             {dataset.name}
           </h1>
+          <p className="mb-[18px] font-mono text-sm text-ink/50">
+            {dataset.slug}
+          </p>
           {dataset.description && (
             <p className="font-serif text-[19px] italic leading-[1.6] text-ink/70">
               {dataset.description}
