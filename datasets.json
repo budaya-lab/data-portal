@@ -578,7 +578,6 @@
   {
     "namespace": "budaya-lab",
     "slug": "ds-adat-sources",
-    "draft": true,
     "name": "Adat Sources",
     "description": "Texts from Wikipedia, blogs, news sites, travel guides and journal articles, in Malay, Indonesian and English, selected by hand as sources on cultural norms in Malaysia and Indonesia.",
     "keywords": [
