@@ -595,6 +595,14 @@
     ],
     "resources": [
       {
+        "name": "input",
+        "title": "Source manifest",
+        "path": "input.csv",
+        "format": "csv",
+        "access": "restricted",
+        "count": 76
+      },
+      {
         "name": "sources",
         "title": "All harvested sources (Markdown with front matter)",
         "path": "sources/",
@@ -617,14 +625,6 @@
         "format": "directory",
         "access": "restricted",
         "count": 41
-      },
-      {
-        "name": "input",
-        "title": "Source manifest",
-        "path": "input.csv",
-        "format": "csv",
-        "access": "restricted",
-        "count": 76
       },
       {
         "name": "buckets",
