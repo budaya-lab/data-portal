@@ -574,5 +574,61 @@
         "slug": "ds-layout-um"
       }
     ]
+  },
+  {
+    "namespace": "budaya-lab",
+    "slug": "ds-adat-sources",
+    "draft": true,
+    "name": "Adat Sources",
+    "description": "Texts from Wikipedia, blogs, news sites, travel guides and journal articles, in Malay, Indonesian and English, selected by hand as sources on cultural norms in Malaysia and Indonesia.",
+    "keywords": [
+      "task:adat",
+      "project:adat",
+      "stage:curated"
+    ],
+    "access": "restricted",
+    "sources": [
+      {
+        "title": "GitHub repository (sign in for access)",
+        "path": "https://github.com/budaya-lab/ds-adat-sources",
+        "access": "restricted"
+      }
+    ],
+    "resources": [
+      {
+        "name": "sources",
+        "title": "All harvested sources (Markdown with front matter)",
+        "path": "sources/",
+        "format": "directory",
+        "access": "restricted",
+        "count": 76
+      },
+      {
+        "name": "sources-my",
+        "title": "Sources about Malaysia",
+        "path": "sources/my/",
+        "format": "directory",
+        "access": "restricted",
+        "count": 35
+      },
+      {
+        "name": "sources-id",
+        "title": "Sources about Indonesia",
+        "path": "sources/id/",
+        "format": "directory",
+        "access": "restricted",
+        "count": 41
+      },
+      {
+        "name": "input",
+        "title": "Source manifest",
+        "path": "input.csv",
+        "format": "csv",
+        "access": "restricted",
+        "count": 76
+      }
+    ],
+    "version": "0.0.0",
+    "created": "2026-11-30T00:00:00Z"
   }
 ]
