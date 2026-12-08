@@ -626,9 +626,15 @@
         "format": "csv",
         "access": "restricted",
         "count": 76
+      },
+      {
+        "name": "buckets",
+        "title": "Public bucket summary",
+        "path": "buckets/budaya-lab/ds-adat-sources.csv",
+        "format": "csv"
       }
     ],
-    "version": "0.0.0",
+    "version": "0.1.0",
     "created": "2026-11-30T00:00:00Z"
   }
 ]
