@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.0](https://github.com/budaya-lab/data-portal/compare/v1.6.0...v1.7.0) (2026-12-08)
+
+
+### Features
+
+* publish ds-adat-sources catalogue record ([037dbd5](https://github.com/budaya-lab/data-portal/commit/037dbd5b37f915ec2ed237c1feed7a26b8e61383))
+* publish ds-adat-sources catalogue record ([5103bcd](https://github.com/budaya-lab/data-portal/commit/5103bcdff84fa00e367f8d197e92c1d711bc59b0))
+
 ## [1.6.0](https://github.com/budaya-lab/data-portal/compare/v1.5.0...v1.6.0) (2026-11-30)
 
 
